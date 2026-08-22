@@ -1,12 +1,30 @@
 {
-  "name": "backend",
-  "module": "index.ts",
+  "name": "forge-backend",
+  "version": "1.0.0",
+  "description": "Forge Backend - Phase 1: AI-powered startup generation API",
+  "module": "src/index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.50",
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/core": "^1.2.9",
+    "@langchain/google-genai": "^2.3.0",
+    "@langchain/langgraph": "^1.4.12",
+    "@supabase/supabase-js": "^2.112.3",
+    "ai": "^7.0.77",
+    "hono": "^4.13.3",
+    "uuid": "^14.0.2",
+    "zod": "^4.4.3"
   }
 }
