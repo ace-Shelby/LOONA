@@ -1,0 +1,213 @@
+/* ═══════════════════════════════════════════════════════
+   TOPBAR — Spacious Open Nav
+   ═══════════════════════════════════════════════════════ */
+
+.topbar {
+  position: relative;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  width: min(100% - 5rem, 1760px);
+  margin: 0 auto;
+  padding: 1.6rem 0 1.4rem;
+  background: rgba(238, 238, 236, 0.65);
+  backdrop-filter: blur(20px);
+  border-radius: 1.85rem;
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* removed ::after border — was ruining the hero notch effect */
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.login-btn {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--brand-dark);
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  transition: opacity var(--transition-base);
+}
+
+.login-btn:hover {
+  opacity: 0.7;
+}
+
+.profile-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: var(--brand-white);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: var(--brand-dark);
+  cursor: pointer;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.profile-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.topbar-spacer {
+  width: 1rem; /* minimal spacer if needed */
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  border: 0;
+  color: var(--brand-dark);
+  background: transparent;
+  font-size: 1.35rem;
+  font-weight: 860;
+  letter-spacing: -0.01em;
+  transition: opacity var(--transition-base);
+}
+
+.brand-lockup:hover {
+  opacity: 0.7;
+}
+
+.brand-logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 1px 3px rgba(20, 20, 24, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.desktop-nav button {
+  position: relative;
+  min-height: 2.4rem;
+  padding: 0 1.15rem;
+  border: 0;
+  border-radius: var(--radius-full);
+  color: var(--brand-muted);
+  background: transparent;
+  font-weight: 550;
+  font-size: 0.85rem;
+  transition: color var(--transition-base), background var(--transition-base);
+}
+
+.desktop-nav button:hover {
+  color: var(--brand-dark);
+}
+
+.desktop-nav button.active {
+  color: var(--brand-dark);
+  background: var(--brand-light);
+  font-weight: 650;
+  box-shadow: 0 1px 4px rgba(20, 20, 24, 0.06);
+}
+
+/* Launch CTA Button */
+.launch-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0 1.15rem;
+  border: 0;
+  border-radius: var(--radius-full);
+  color: #fff;
+  background: var(--brand-dark);
+  font-weight: 650;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 8px rgba(20, 20, 24, 0.12);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), background var(--transition-base);
+}
+
+.launch-cta:hover {
+  transform: translateY(-1px);
+  background: var(--brand-slate);
+  box-shadow: 0 4px 16px rgba(20, 20, 24, 0.18);
+}
+
+.launch-cta svg {
+  color: var(--sunrise-amber);
+}
+
+/* Mobile */
+.mobile-menu-button {
+  display: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--radius-full);
+  color: var(--brand-dark);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 1px 3px rgba(20, 20, 24, 0.06);
+  transition: background var(--transition-base);
+}
+
+.mobile-menu-button:hover {
+  background: #fff;
+}
+
+.mobile-menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  display: grid;
+  gap: 0.25rem;
+  width: min(20rem, calc(100vw - 2rem));
+  padding: 0.6rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 24px 70px rgba(24, 24, 24, 0.15);
+  backdrop-filter: blur(24px);
+  animation: fadeInUp 0.25s var(--ease-out);
+}
+
+.mobile-menu button {
+  min-height: 2.8rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: #343434;
+  background: transparent;
+  text-align: left;
+  padding: 0 1rem;
+  font-weight: 500;
+  transition: background var(--transition-base);
+}
+
+.mobile-menu button:hover {
+  background: rgba(32, 33, 36, 0.05);
+}
+
+.mobile-launch {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fff !important;
+  background: var(--brand-dark) !important;
+  font-weight: 650 !important;
+}
+
