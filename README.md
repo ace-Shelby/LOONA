@@ -89,7 +89,7 @@ Open `http://localhost:5174` in your browser.
 
 LOONA was brought to life by this incredible team:
 
-- **@hharryy (Hari)**
+- **@hharryy (hharryy)**
 - **Ritik Rikhi**
 - **Ashutosh Yadav**
 - **Bhoomika Chauhan**
