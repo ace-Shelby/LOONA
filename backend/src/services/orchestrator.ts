@@ -14,10 +14,10 @@ import {
 import { updateProjectSectionStatus, updateProject, getProjectById } from './supabase';
 import { projectEvents } from './events';
 
-const useMockAi = !(process.env.GEMINI_API_KEY || process.env.GOOGLE_GENERATIVE_AI_API_KEY);
+const useMockAi = false;
 
 if (useMockAi) {
-  console.warn('⚠️ GEMINI_API_KEY or GOOGLE_GENERATIVE_AI_API_KEY missing. LangGraph will run with MOCK AI responses.');
+  console.warn('⚠️ LangGraph will run with MOCK AI responses.');
 }
 
 const getModel = () => google('gemini-3.6-flash');
