@@ -811,7 +811,7 @@ function ChatPage({ goTo, initialProject, userId, session }) {
   // Auto-scroll ref
   const messagesEndRef = useRef(null)
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' })
+    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
   }, [messages, generating, showSectionPicker])
 
   // Set initial active tab when outputs become available (or on load from history)

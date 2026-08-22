@@ -1016,6 +1016,39 @@ button {
   object-fit: contain;
 }
 
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: var(--brand-charcoal);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: black;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: rgba(0,0,0,0.05);
+  color: var(--brand-dark);
+}
+
+.btn-secondary:hover {
+  background: rgba(0,0,0,0.08);
+}
+
 .desktop-nav {
   display: flex;
   align-items: center;
